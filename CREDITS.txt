@@ -1,0 +1,4 @@
+Modelos 3D das armas (licença CC-BY-4.0, http://creativecommons.org/licenses/by/4.0/):
+- "Low-Poly Berthier Rifle" por TastyTony - https://sketchfab.com/3d-models/low-poly-berthier-rifle-bb8b6713100943bf80d50ed3c042d9d9
+- "Low-Poly Winchester Model 1897" por TastyTony - https://sketchfab.com/3d-models/low-poly-winchester-model-1897-555cc635573743e596f70414a31f298f
+Os modelos foram convertidos para o jogo.
